@@ -1,0 +1,22 @@
+notefall
+Copyright (C) its contributors
+
+notefall is free software under the GNU General Public License version 3; see LICENSE.
+
+Ported code
+  The hand inference and the judging and wait-mode rules are ported from sightread
+  (https://github.com/sightread/sightread), GPLv3, copyright its authors.
+  The layout of the song library folder follows sightread's.
+
+Artwork
+  The icon and banner artwork were generated with an AI image model.
+
+Libraries
+  The application includes these libraries, each under the Apache License, Version 2.0
+  (https://www.apache.org/licenses/LICENSE-2.0):
+    - Kotlin standard library (JetBrains)
+    - kotlinx.coroutines (JetBrains)
+    - JetBrains annotations
+    - AndroidX libraries, including Jetpack Compose (The Android Open Source Project)
+    - Guava ListenableFuture (Google)
+    - JSpecify annotations

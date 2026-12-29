@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+build/
+out/
+local.properties
+*.apk
+
+# The song library stays out of the repo; MIDI files only as test resources.
+/library/
+*.mid
+*.MID
+*.midi
+*.MIDI
+*.kar
+!app/src/test/resources/**/*.mid

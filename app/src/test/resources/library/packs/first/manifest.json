@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "songs": [
+    {"id": "a1", "file": "songs/a1.mid", "title": "Teapot Waltz", "difficulty": 2.5, "difficultyTags": ["slow", "chords"],
+     "duration": 61.6, "category": "classical", "series": "Kitchen Suite", "composer": "A. Kettle", "license": "test"},
+    {"id": "a2", "file": "songs/a2.mid", "title": "brick march", "difficulty": 4.0, "difficultyTags": [],
+     "duration": 30, "category": "game", "series": "Block Land", "license": "test"},
+    {"id": "a3", "file": "songs/a3.mid", "title": "Cloud Song", "difficulty": 1.0,
+     "duration": 125, "category": "game", "composer": "B. Nimbus", "license": "test"}
+  ]
+}

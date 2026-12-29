@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Screens -->
+    <string name="screen_library">曲库</string>
+    <string name="screen_free">自由弹奏</string>
+    <string name="screen_settings">设置</string>
+    <string name="screen_play">演奏</string>
+
+    <!-- Common -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="back">返回</string>
+    <string name="delete">删除</string>
+    <string name="rename">重命名</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="percent">%1$d%%</string>
+
+    <!-- Connection -->
+    <string name="link_off">未连接</string>
+    <string name="link_scanning">搜索中</string>
+    <string name="link_connecting">连接中</string>
+    <string name="link_connected">已连接 %1$s</string>
+    <string name="demo_device">演示设备</string>
+    <string name="disconnect">断开连接</string>
+    <string name="switch_device">切换设备</string>
+    <string name="pick_title">选择钢琴</string>
+    <string name="pick_usual">%1$s（常用）</string>
+    <string name="open_failed">无法连接 %1$s</string>
+    <string name="scan_unavailable">无法搜索钢琴，请确认蓝牙已开启</string>
+    <string name="permission_needed">需要蓝牙权限才能连接，请到系统设置中允许</string>
+    <string name="scan_missed">找不到钢琴，请确认钢琴已开机</string>
+    <string name="scan_missed_location">找不到钢琴，请确认钢琴已开机\n请确认已开启定位</string>
+
+    <!-- Settings -->
+    <string name="connection_kind">钢琴连接方式</string>
+    <string name="connection_bluetooth">蓝牙</string>
+    <string name="connection_demo">演示</string>
+    <string name="usual_device">常用设备</string>
+    <string name="usual_none">暂无</string>
+    <string name="forget">忘记</string>
+    <string name="usual_hint">连接成功的设备会记下来，下次直接连接</string>
+    <string name="scroll_speed">滚动速度 %1$d%%</string>
+    <string name="scroll_speed_hint">下落音符与乐谱共用</string>
+    <string name="count_in">预备拍</string>
+    <string name="count_in_hint">开始播放和每次循环前，先空一小节</string>
+    <string name="keyboard_height">键盘高度</string>
+    <string name="keyboard_small">小</string>
+    <string name="keyboard_medium">中</string>
+    <string name="keyboard_large">大</string>
+    <string name="keyboard_height_hint">演奏界面的键盘</string>
+    <string name="language">语言</string>
+    <string name="language_system">跟随系统</string>
+    <string name="version">版本 %1$s</string>
+    <string name="updates">更新</string>
+    <string name="update_check">检查更新</string>
+    <string name="update_checking">检查中…</string>
+    <string name="update_current">已是最新版本</string>
+    <string name="update_available">有新版本 %1$s</string>
+    <string name="update_failed">无法检查更新</string>
+    <string name="update_now">更新</string>
+    <string name="update_downloading">下载中 %1$d%%</string>
+    <string name="update_not_done">无法更新</string>
+    <string name="update_allow">请允许 notefall 安装应用，再点一次“更新”。</string>
+    <string name="update_auto">自动检查</string>
+    <string name="update_auto_hint">每天最多一次，向 GitHub 查询</string>
+    <string name="about">关于</string>
+    <string name="licence">许可证：GNU GPL v3</string>
+    <string name="source_code">源代码</string>
+    <string name="no_browser">没有可以打开此链接的应用</string>
+    <string name="credits_code">左右手推断与练习规则移植自 sightread（GPLv3）。</string>
+    <string name="credits_other">美术图由 AI 生成。</string>
+    <string name="open_source_licences">开放源代码许可</string>
+    <string name="open_source_libraries">Kotlin、kotlinx.coroutines 与 AndroidX／Jetpack Compose：Apache License 2.0</string>
+
+    <!-- Play screen -->
+    <string name="right_hand">右手</string>
+    <string name="left_hand">左手</string>
+    <string name="backing">伴奏</string>
+    <string name="role_self">自己弹</string>
+    <string name="role_piano">钢琴弹</string>
+    <string name="role_mute">静音</string>
+    <string name="role_button">%1$s %2$s</string>
+    <string name="view_sheet">显示 乐谱</string>
+    <string name="view_falling">显示 下落</string>
+    <string name="parts">声部</string>
+    <string name="more">更多</string>
+    <string name="loop">循环</string>
+    <string name="wait_mode">等待</string>
+    <string name="auto_play">自动弹</string>
+    <string name="piano_disconnected">钢琴已断开连接</string>
+    <string name="loop_pick_start">点击进度条选择起点</string>
+    <string name="loop_pick_end">点击进度条选择终点</string>
+    <string name="waiting_for_you">等你弹</string>
+    <string name="last_round">上一轮：分数 %1$d · 准确率 %2$d%%</string>
+    <string name="hit_counts">完美 %1$d · 好 %2$d · 漏 %3$d · 错 %4$d</string>
+    <string name="score">分数 %1$d</string>
+    <string name="accuracy">准确率 %1$d%%</string>
+    <string name="again">再来一次</string>
+
+    <!-- Parts dialog -->
+    <string name="single_track">这首曲子只有一个音轨，以中央 C 分左右手</string>
+    <string name="track_fallback">音轨 %1$d</string>
+    <plurals name="track_notes">
+        <item quantity="other">%1$d 个音 · %2$s</item>
+    </plurals>
+
+    <!-- Files -->
+    <string name="open_file">打开文件</string>
+    <string name="unreadable">无法读取这个文件</string>
+    <string name="no_notes">这个文件没有音符</string>
+    <string name="not_midi">不是有效的 MIDI 文件</string>
+    <string name="too_large">文件太大</string>
+    <string name="not_found">找不到文件</string>
+    <string name="cannot_open">无法打开文件</string>
+
+    <!-- Demo songs (debug builds) -->
+    <string name="open_demo_song">打开示范曲</string>
+    <string name="demo_song_title">示范曲</string>
+    <string name="open_staff_demo">打开乐谱示范曲</string>
+    <string name="staff_demo_title">乐谱示范曲</string>
+    <string name="open_flats_demo">打开降号示范曲</string>
+    <string name="flats_demo_title">降号示范曲</string>
+
+    <!-- Recordings -->
+    <string name="my_recordings">我的录音</string>
+    <string name="no_recordings">还没有录音</string>
+    <string name="record">录音</string>
+    <string name="stop">停止</string>
+    <string name="recording_time">录音中 %1$s</string>
+    <string name="saved">已保存 %1$s</string>
+    <string name="retry">重试</string>
+    <string name="discard">放弃</string>
+    <string name="save_failed">录音保存失败</string>
+    <string name="record_limit">已达到录音上限</string>
+    <string name="name_too_long">名称太长</string>
+    <string name="name_invalid">名称不能为空或包含 / \\</string>
+    <string name="rename_failed">重命名失败</string>
+    <string name="delete_take_title">删除这条录音？</string>
+    <string name="delete_failed">删除失败</string>
+
+    <!-- Library -->
+    <string name="search_hint">搜索曲名、系列、作曲者</string>
+    <string name="clear">清除</string>
+    <string name="no_match">没有符合的曲子</string>
+    <string name="library_unreadable">无法读取曲库</string>
+    <string name="no_recent">还没有打开过曲子</string>
+    <string name="no_favourites">还没有收藏的曲子</string>
+    <string name="pack_unreadable">无法读取这个曲包</string>
+    <string name="reload">重新读取</string>
+    <string name="no_library">还没有曲库</string>
+    <string name="library_folder">曲库文件夹：%1$s</string>
+    <string name="push_hint">在电脑上运行 tools/push-library.sh</string>
+    <string name="tab_recent">最近</string>
+    <string name="tab_favourites">收藏</string>
+    <string name="all_count">全部 %1$d</string>
+    <string name="category_count">%1$s %2$d</string>
+    <string name="length_any">全部时长</string>
+    <string name="length_short">1 分钟内</string>
+    <string name="length_medium">1–3 分钟</string>
+    <string name="length_long">3 分钟以上</string>
+    <string name="sort_by">排序：%1$s</string>
+    <string name="sort_default">默认顺序</string>
+    <string name="sort_title">名称</string>
+    <string name="sort_difficulty">难度</string>
+    <string name="sort_duration">时长</string>
+    <string name="difficulty">难度 %1$.1f</string>
+    <string name="favourite_add">加入收藏</string>
+    <string name="favourite_remove">取消收藏</string>
+    <string name="category_classical">古典</string>
+    <string name="category_baroque">巴洛克</string>
+    <string name="category_romantic">浪漫派</string>
+    <string name="category_modern">现代</string>
+    <string name="category_etude">练习曲</string>
+    <string name="category_game">游戏</string>
+    <string name="category_anime">动漫</string>
+    <string name="category_ghibli">吉卜力</string>
+    <string name="category_pop">流行</string>
+    <string name="category_cpop">华语流行</string>
+    <string name="category_film">电影</string>
+    <string name="category_folk">民谣</string>
+    <string name="category_jazz">爵士</string>
+    <string name="category_children">儿歌</string>
+    <string name="category_christmas">圣诞</string>
+    <string name="category_other">其他</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "packs": [
+    {"id": "broken", "title": "壞掉包", "level": 3, "songCount": 1, "manifestUrl": "packs/broken/manifest.json"},
+    {"id": "second", "title": "第二包", "level": 2, "songCount": 1, "manifestUrl": "packs/second/manifest.json"},
+    {"id": "first", "title": "第一包", "level": 1, "songCount": 3, "manifestUrl": "packs/first/manifest.json"}
+  ]
+}
